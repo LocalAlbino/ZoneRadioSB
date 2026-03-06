@@ -2,6 +2,7 @@ package io.github.localalbino.zoneradiosb.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
@@ -10,6 +11,7 @@ import java.util.List;
 
 @Entity
 @Table(name = "tracks")
+@Data
 @NoArgsConstructor
 @AllArgsConstructor
 public class Track {
